@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A. L'Artisan | Plomberie & Rénovation à Puzieux</title>
+    <meta name="description" content="Artisan multiservices à Puzieux (88500). Plomberie, électricité, carrelage, plâtrerie. 13 ans d'expérience. Intervention 7j/7.">
+
+    <!-- Fonts: Inter (Modern, Apple-like) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9', // Sky blue
+                            600: '#0284c7',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    boxShadow: {
+                        'apple': '0 4px 24px rgba(0,0,0,0.06)',
+                        'apple-hover': '0 8px 32px rgba(0,0,0,0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles for Scroll Reveal -->
+    <style>
+        /* Base styles */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); /* Apple-style easing */
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Staggered delays for children */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="absolute inset-0 bg-white/80 backdrop-blur-md border-b border-gray-200/50"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center text-white shadow-lg">
+                        <span class="font-bold text-xl">A</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-lg leading-tight tracking-tight">A. L'Artisan</span>
+                        <span class="text-xs text-gray-500 font-medium tracking-wide">PUZIEUX (88500)</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Nos Services</a>
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">L'Entreprise</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-brand-600 text-white text-sm font-medium rounded-full shadow-lg shadow-brand-500/30 hover:bg-brand-700 hover:scale-105 transition-all duration-300">
+                        Nous Contacter
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white border-b border-gray-100 shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#services" class="block px-3 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-50">Nos Services</a>
+                <a href="#about" class="block px-3 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-50">L'Entreprise</a>
+                <a href="#contact" class="block px-3 py-3 rounded-lg text-base font-medium text-brand-600 hover:bg-brand-50 font-semibold">Nous Contacter</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto reveal">
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-brand-50 text-brand-600 text-xs font-semibold tracking-wide uppercase mb-6 border border-brand-100">
+                    <span class="w-2 h-2 rounded-full bg-brand-500 mr-2 animate-pulse"></span>
+                    Disponible 7j/7 de 8h à 19h
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-gray-900 mb-6 leading-tight">
+                    Plomberie, Carrelage & <br class="hidden md:block" />
+                    <span class="text-brand-600">Électricité à Puzieux</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-10 leading-relaxed">
+                    Une tradition familiale de qualité depuis 13 ans. <br class="hidden md:block"/>
+                    Nous donnons vie à vos projets de rénovation et d'aménagement.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-gray-900 text-white font-medium rounded-full shadow-xl hover:bg-gray-800 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        Demander un devis
+                    </a>
+                    <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-white text-gray-900 border border-gray-200 font-medium rounded-full hover:bg-gray-50 transition-all duration-300 flex items-center justify-center gap-2">
+                        Voir nos services
+                        <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative Background Gradient -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full z-0 pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-brand-200/30 rounded-full blur-3xl mix-blend-multiply animate-blob"></div>
+            <div class="absolute top-20 right-10 w-72 h-72 bg-purple-200/30 rounded-full blur-3xl mix-blend-multiply animate-blob animation-delay-2000"></div>
+        </div>
+    </section>
+
+    <!-- Main Services Grid -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 tracking-tight">Nos Domaines d'Expertise</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">
+                    Des solutions complètes pour votre habitat, réalisées avec le souci du détail.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="reveal delay-100 group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-apple-hover transition-all duration-300 hover:bg-white">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="droplets" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Plomberie & Élec</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Installation sanitaire, réparation de fuites, pose de luminaire et mise aux normes électriques.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="reveal delay-200 group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-apple-hover transition-all duration-300 hover:bg-white">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="hammer" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Plâtrerie & Rénov</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Travaux d'isolation, cloisons sèches, pose de carrelage et aménagement de combles.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="reveal delay-300 group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-apple-hover transition-all duration-300 hover:bg-white">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="recycle" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Récupération</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Service professionnel de récupération de métaux pour les particuliers et professionnels.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="reveal delay-100 group p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:shadow-apple-hover transition-all duration-300 hover:bg-white">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="trash-2" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Débarras</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Vide maison, caves et locaux. Nous laissons les lieux propres et dégagés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed List Section (Specific Works) -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                
+                <!-- Left: Image -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] group">
+                        <!-- Placeholder Image -->
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1200&auto=format&fit=crop" alt="Chantier rénovation" class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+                            <p class="text-white font-medium text-lg">Projets sur-mesure à Puzieux et environs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6 tracking-tight reveal">Interventions Spécifiques</h2>
+                    <p class="text-gray-600 mb-8 reveal delay-100">
+                        Au-delà des travaux généraux, nous sommes spécialisés dans des installations techniques précises pour améliorer votre confort quotidien.
+                    </p>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-center p-4 bg-white rounded-2xl shadow-sm reveal delay-100 border border-gray-100">
+                            <div class="w-10 h-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i data-lucide="zap"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Borne de recharge véhicule électrique</span>
+                        </li>
+                        <li class="flex items-center p-4 bg-white rounded-2xl shadow-sm reveal delay-200 border border-gray-100">
+                            <div class="w-10 h-10 rounded-full bg-yellow-100 text-yellow-600 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i data-lucide="door-open"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Rénovation de portes</span>
+                        </li>
+                        <li class="flex items-center p-4 bg-white rounded-2xl shadow-sm reveal delay-300 border border-gray-100">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i data-lucide="lightbulb"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Pose de luminaires & éclairage</span>
+                        </li>
+                        <li class="flex items-center p-4 bg-white rounded-2xl shadow-sm reveal delay-100 border border-gray-100">
+                            <div class="w-10 h-10 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i data-lucide="bath"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Installation équipements sanitaires</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Story Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <div class="w-16 h-1 bg-brand-500 mx-auto mb-8 rounded-full"></div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 tracking-tight">Une histoire de famille</h2>
+            <div class="prose prose-lg mx-auto text-gray-600">
+                <p class="mb-6">
+                    Forts d'une expérience de <strong>13 ans</strong> dans le secteur du bâtiment, nous sommes fiers de perpétuer une tradition familiale. Notre fondateur a suivi les traces de son père, lui-même professionnel reconnu dans ce domaine.
+                </p>
+                <p>
+                    La réactivité est l'une de nos valeurs principales. Nous comprenons que les problèmes de plomberie ou de plâtrerie peuvent survenir à tout moment. C'est pourquoi nous intervenons rapidement pour résoudre vos problèmes, avec le souci du travail bien fait.
+                </p>
+            </div>
+            
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
+                <div class="p-4">
+                    <div class="text-4xl font-bold text-brand-600 mb-2">13+</div>
+                    <div class="text-sm font-medium text-gray-500 uppercase tracking-wide">Années d'expérience</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl font-bold text-brand-600 mb-2">7j/7</div>
+                    <div class="text-sm font-medium text-gray-500 uppercase tracking-wide">Intervention</div>
+                </div>
+                <div class="col-span-2 md:col-span-1 p-4">
+                    <div class="text-4xl font-bold text-brand-600 mb-2">100%</div>
+                    <div class="text-sm font-medium text-gray-500 uppercase tracking-wide">Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="py-20 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Abstract Decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Passez du rêve à la réalité</h2>
+                    <p class="text-gray-400 text-lg mb-8">
+                        Nous sommes à votre écoute pour vous conseiller. Que ce soit pour choisir les matériaux ou donner vie à vos projets, contactez-nous dès aujourd'hui.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-white/10 rounded-xl">
+                                <i data-lucide="map-pin" class="text-brand-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white">Localisation</h4>
+                                <p class="text-gray-400">88500 PUZIEUX, Vosges</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-white/10 rounded-xl">
+                                <i data-lucide="clock" class="text-brand-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white">Horaires d'ouverture</h4>
+                                <p class="text-gray-400">Lundi au Dimanche</p>
+                                <p class="text-brand-400 font-medium">08:00 - 19:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 md:p-10 text-gray-900 shadow-2xl reveal delay-100">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold mb-2">Contact Rapide</h3>
+                        <p class="text-gray-500">Appelez-nous directement pour une réponse immédiate.</p>
+                    </div>
+                    
+                    <a href="tel:0123456789" class="group block w-full py-6 bg-brand-600 text-white rounded-2xl text-center font-bold text-xl hover:bg-brand-700 transition-all shadow-lg hover:shadow-brand-500/25 mb-6">
+                        <span class="flex items-center justify-center gap-3">
+                            <i data-lucide="phone-call" class="group-hover:animate-bounce"></i>
+                            01 23 45 67 89
+                        </span>
+                        <span class="text-sm font-normal opacity-90 block mt-1">Cliquez pour appeler</span>
+                    </a>
+
+                    <div class="text-center">
+                        <p class="text-xs text-gray-400 uppercase tracking-wide font-semibold mb-4">Suivez-nous</p>
+                        <div class="flex justify-center gap-4">
+                            <a href="#" class="p-3 bg-gray-100 rounded-full text-gray-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">
+                                <i data-lucide="facebook"></i>
+                            </a>
+                            <a href="#" class="p-3 bg-gray-100 rounded-full text-gray-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">
+                                <i data-lucide="instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gray-900 rounded-lg flex items-center justify-center text-white">
+                    <span class="font-bold">A</span>
+                </div>
+                <span class="font-bold text-gray-900">A. L'Artisan</span>
+            </div>
+            
+            <div class="text-sm text-gray-500 flex flex-wrap justify-center gap-6">
+                <a href="#" class="hover:text-gray-900">Législation & RGPD</a>
+                <a href="#" class="hover:text-gray-900">Mettre à jour mon site</a>
+            </div>
+
+            <div class="text-xs text-gray-400 text-center md:text-right">
+                <p>&copy; 2024 A.L ARTISAN. Tous droits réservés.</p>
+                <p class="mt-1">Créé par <span class="font-semibold text-gray-500">Local.fr</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity and Animations -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let isMenuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                menuBtn.innerHTML = '<i data-lucide="x"></i>';
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuBtn.innerHTML = '<i data-lucide="menu"></i>';
+            }
+            lucide.createIcons();
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                isMenuOpen = false;
+                mobileMenu.classList.add('hidden');
+                menuBtn.innerHTML = '<i data-lucide="menu"></i>';
+                lucide.createIcons();
+            });
+        });
+
+        // Navbar Scroll Effect (Glassmorphism adjustments)
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-sm');
+            } else {
+                navbar.classList.remove('shadow-sm');
+            }
+        });
+
+        // Scroll Reveal Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
